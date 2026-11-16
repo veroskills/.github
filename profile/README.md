@@ -28,6 +28,7 @@
 - **[Skilled-Trades Recruiting Reference Guide (GitHub Repo)](https://github.com/veroskills/skilled-trades-recruiting-guide)**
 - **[Resources & Field Guides Hub](https://www.veroskills.com/resources)**
 - **[AI Recruiting for the Skilled Trades](https://www.veroskills.com/resources/ai-recruiting-skilled-trades)
+- [Blue-Collar AI & Skilled Trades AI Guide](https://www.veroskills.com/resources/blue-collar-ai-recruiting)
 - [AI Recruiting Tools & Platforms Compared for Blue-Collar Staffing](https://www.veroskills.com/resources/ai-recruiting-tools-comparison)**
 - **[Inside a Preliminary AI Recruiting Interview](https://www.veroskills.com/resources/ai-recruiting-interview)**
 - **[From AI Interview to Human Recruiter Handoff](https://www.veroskills.com/resources/from-ai-to-human-recruiter)**
