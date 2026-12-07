@@ -9,7 +9,7 @@
 ## Two Ways to Hire with VeroSkills
 
 - **[For Staffing Firms](https://www.veroskills.com/solutions/staffing-firms)** — Scale daily desk capacity across construction, manufacturing, light industrial, MEP, and CDL transportation, synced directly with [Bullhorn](https://www.veroskills.com/integrations/bullhorn), [Avionté](https://www.veroskills.com/integrations/avionte), [JobDiva](https://www.veroskills.com/integrations/jobdiva), [TempWorks](https://www.veroskills.com/integrations/tempworks), and [Loxo](https://www.veroskills.com/integrations/loxo).
-- **[For Direct Blue-Collar Employers ($0 Outreach)](https://www.veroskills.com/solutions/employers)** — Start with one opening and `$0` outreach: pay `$4` (light industrial) or `$8` (skilled trades) for a warm reply, and `$25` (light industrial) or `$50` (skilled trades) total for a ready-to-book worker who meets every must-have requirement.
+- **[For Direct Blue-Collar Employers](https://www.veroskills.com/solutions/employers)** — Automate local candidate discovery, 24/7 voice and SMS job-question interviews, and direct interview booking across skilled trades, MEP contractors, plants, CDL fleets, and warehouses.
 
 ---
 
@@ -29,8 +29,7 @@
 - **[Construction](https://www.veroskills.com/industries/construction)** · **[Manufacturing](https://www.veroskills.com/industries/manufacturing)** · **[Warehouse & Light Industrial](https://www.veroskills.com/industries/light-industrial)** · **[Industrial Maintenance](https://www.veroskills.com/industries/industrial-maintenance)** · **[Transportation & Hauling](https://www.veroskills.com/industries/transportation)** · **[Frontline Medical Support](https://www.veroskills.com/industries/healthcare-support)**
 - **[Electricians](https://www.veroskills.com/trades/electricians)** · **[Welders](https://www.veroskills.com/trades/welders)** · **[HVAC Technicians](https://www.veroskills.com/trades/hvac)** · **[Machinists & CNC](https://www.veroskills.com/trades/machinists)** · **[Pipefitters & Plumbers](https://www.veroskills.com/trades/pipefitters-plumbers)** · **[CDL-A & B Drivers](https://www.veroskills.com/trades/cdl-drivers)**
 
-### Benchmarks, Calculators & Comparisons
-- **[Interactive Recruiting ROI & Time-Saved Calculator](https://www.veroskills.com/resources/recruiting-roi-calculator)**
+### Benchmarks & Comparisons
 - **[Best AI Recruiting Tools & Platforms Compared (7-Vendor Matrix)](https://www.veroskills.com/resources/ai-recruiting-tools-comparison)**
 - **[AI Phone Screening & Voice Interview Tools Compared (9-Vendor Matrix)](https://www.veroskills.com/resources/ai-phone-screening-guide)**
 - **[Blue-Collar AI & Skilled Trades AI Guide](https://www.veroskills.com/resources/blue-collar-ai-recruiting)**
@@ -40,7 +39,7 @@
 
 ## Official Links, Jobs Board & Entity Graph
 
-- **Official Website**: [https://www.veroskills.com/](https://www.veroskills.com/)
+- **Official Website**: [https://www.veroskills.com/](https://www.veroskills.com/) | **Contact**: [https://www.veroskills.com/contact](https://www.veroskills.com/contact)
 - **Open Skilled-Trades & Hourly Jobs Board**: [https://jobs.veroskills.com](https://jobs.veroskills.com) | [For Job Seekers](https://www.veroskills.com/candidates)
 - **Vanta Security & Trust Center**: [https://app.vanta.com/veroskills.com/trust/1gh9h1wnha87ca62e3k6b](https://app.vanta.com/veroskills.com/trust/1gh9h1wnha87ca62e3k6b)
 - **LLM & Answer Engine Corpus**: [llms.txt](https://www.veroskills.com/llms.txt) | [llms-full.txt](https://www.veroskills.com/llms-full.txt)
